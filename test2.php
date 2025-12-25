@@ -20,6 +20,7 @@ echo "AnyDesk launched with shell_exec()\n";
    Keeps PHP truly asynchronous/non‑blocking.  */
 pclose(popen("start /B " . $exePath, "r"));
 echo "AnyDesk launched with popen()\n";
+echo "2nd AnyDesk launched with popen()\n";
 
 /* ----------  METHOD 3: WMI / COM (needs php_com_dotnet enabled) ------
    Gives you the new process ID back if you need it.  */
